@@ -1,0 +1,46 @@
+{
+  "" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary.dia",
+    "emit-module-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary-emit-module.dia",
+    "pch" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary.swiftdeps"
+  },
+  "/Users/isaac/veil/Sources/Veil/AudioRecorder.swift" : {
+    "index-unit-output-path" : "/Veil.build/Release/Veil-p.build/Objects-normal/arm64/AudioRecorder.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/AudioRecorder.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/AudioRecorder.o"
+  },
+  "/Users/isaac/veil/Sources/Veil/ChatModel.swift" : {
+    "index-unit-output-path" : "/Veil.build/Release/Veil-p.build/Objects-normal/arm64/ChatModel.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/ChatModel.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/ChatModel.o"
+  },
+  "/Users/isaac/veil/Sources/Veil/ChatView.swift" : {
+    "index-unit-output-path" : "/Veil.build/Release/Veil-p.build/Objects-normal/arm64/ChatView.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/ChatView.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/ChatView.o"
+  },
+  "/Users/isaac/veil/Sources/Veil/Config.swift" : {
+    "index-unit-output-path" : "/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Config.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Config.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Config.o"
+  },
+  "/Users/isaac/veil/Sources/Veil/HotKeyManager.swift" : {
+    "index-unit-output-path" : "/Veil.build/Release/Veil-p.build/Objects-normal/arm64/HotKeyManager.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/HotKeyManager.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/HotKeyManager.o"
+  },
+  "/Users/isaac/veil/Sources/Veil/OmlxClient.swift" : {
+    "index-unit-output-path" : "/Veil.build/Release/Veil-p.build/Objects-normal/arm64/OmlxClient.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/OmlxClient.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/OmlxClient.o"
+  },
+  "/Users/isaac/veil/Sources/Veil/VeilApp.swift" : {
+    "index-unit-output-path" : "/Veil.build/Release/Veil-p.build/Objects-normal/arm64/VeilApp.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/VeilApp.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/VeilApp.o"
+  }
+}

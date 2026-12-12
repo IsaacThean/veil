@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Veil</string>
+    <key>CFBundleDisplayName</key>
+    <string>Veil</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.veil.app</string>
+    <key>CFBundleExecutable</key>
+    <string>Veil</string>
+    <key>CFBundleVersion</key>
+    <string>0.1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <!-- The big one: no Dock icon, no ⌘-Tab, no menu bar presence -->
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Veil uses the microphone for local whisper speech-to-text.</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>

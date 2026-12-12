@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Veil-primary.dia",
+    "emit-module-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Veil-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Veil-primary-emit-module.dia",
+    "pch" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Veil-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Veil-primary.swiftdeps"
+  },
+  "/Users/isaac/veil/Sources/Veil/AudioRecorder.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/AudioRecorder.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/AudioRecorder.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/AudioRecorder.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/AudioRecorder.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/AudioRecorder.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/AudioRecorder.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/AudioRecorder.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/AudioRecorder~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/ChatModel.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatModel.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatModel.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatModel.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatModel.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatModel.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatModel.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatModel.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatModel~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/ChatView.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatView.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatView.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatView.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatView.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatView.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatView.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatView.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/ChatView~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/Config.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Config.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Config.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Config.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Config.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Config.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Config.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Config.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/Config~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/DebugLog.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/DebugLog.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/DebugLog.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/DebugLog.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/DebugLog.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/DebugLog.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/DebugLog.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/DebugLog.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/DebugLog~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/HotKeyManager.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/HotKeyManager.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/HotKeyManager.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/HotKeyManager.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/HotKeyManager.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/HotKeyManager.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/HotKeyManager.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/HotKeyManager.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/HotKeyManager~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/MCPManager.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/MCPManager.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/MCPManager.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/MCPManager.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/MCPManager.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/MCPManager.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/MCPManager.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/MCPManager.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/MCPManager~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/OmlxClient.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/OmlxClient.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/OmlxClient.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/OmlxClient.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/OmlxClient.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/OmlxClient.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/OmlxClient.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/OmlxClient.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/OmlxClient~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/SettingsView.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/SettingsView.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/SettingsView.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/SettingsView.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/isaac/veil/Sources/Veil/VeilApp.swift" : {
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/VeilApp.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/VeilApp.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/VeilApp.dia",
+    "index-unit-output-path" : "/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/VeilApp.o",
+    "llvm-bc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/VeilApp.bc",
+    "object" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/VeilApp.o",
+    "swift-dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/VeilApp.swiftdeps",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Debug/Veil-p.build/Objects-normal/arm64/VeilApp~partial.swiftmodule"
+  }
+}

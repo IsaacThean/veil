@@ -1,0 +1,11 @@
+{
+  "/Users/isaac/veil/Sources/Veil/AudioRecorder.swift" : {
+    "abi-baseline-json" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil.abi.json",
+    "const-values" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary.swiftconstvalues",
+    "dependencies" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary.d",
+    "diagnostics" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil-primary.dia",
+    "swiftdoc" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil.swiftdoc",
+    "swiftmodule" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil.swiftmodule",
+    "swiftsourceinfo" : "/Users/isaac/veil/.build/out/Intermediates.noindex/Veil.build/Release/Veil-p.build/Objects-normal/arm64/Veil.swiftsourceinfo"
+  }
+}
